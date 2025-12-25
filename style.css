@@ -1,31 +1,19 @@
 /* --------- :root Variables --------- */
 :root {
-    /* ===== Primary Colors ===== */
-    --color-primary: #432323;
-    /* Main accent / buttons / headings */
-    --color-primary-hover: #311818;
-    /* Darker shade for hover effects */
+  --color-primary: #3F4E4F;      /* warm slate */
+  --color-primary-hover: #2F3A3B;
 
-    /* ===== Background ===== */
-    --color-background: #E0D9D9;
-    /* Main page background */
-    --color-section: #5A9690;
-    /* Section background alternate */
+  --color-background: #F6F5F3;   /* cozy off-white */
+  --color-section: #E8E6E1;      /* soft section contrast */
 
-    /* ===== Text Colors ===== */
-    --color-text: #2F5755;
-    /* Main body text */
-    --color-secondary: #7A7A7A;
-    /* Secondary text / captions / subtle elements */
+  --color-text: #2C2C2C;         /* comfortable reading */
+  --color-secondary: #6B7280;    /* muted gray */
 
-    /* ===== Accent ===== */
-    --color-accent: #8AB0AC;
-    /* Optional highlights for buttons, icons, small elements */
-
-    /* Fonts */
-    --font-body: 'Lato', sans-serif;
-    --font-heading: 'Montserrat', sans-serif;
+  --color-accent: #A27B5C;       /* warm coffee accent */
 }
+
+
+
 
 /* --------- Reset / Base Styles --------- */
 * {
@@ -44,6 +32,22 @@ body {
     color: var(--color-text);
     line-height: 1.6;
 }
+
+body.dark-theme {
+  --color-primary: #DCD7C9;
+  --color-primary-hover: #BFB8A6;
+
+  --color-background: #1E1E1E;   /* not pure black */
+  --color-section: #2A2A2A;
+
+  --color-text: #EAEAEA;
+  --color-secondary: #9CA3AF;
+
+  --color-accent: #A27B5C;
+}
+
+
+
 
 /* --------- Links --------- */
 a {
@@ -101,6 +105,20 @@ nav {
     background-color: var(--color-primary-hover);
 }
 
+#theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: var(--color-text);
+    transition: transform 0.3s ease;
+}
+
+#theme-toggle:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+
 /* --------- Welcome Section --------- */
 #welcome {
     height: 100vh;
@@ -153,7 +171,7 @@ nav {
     color: var(--color-text);
 }
 
-.hero-buttons button{
+.hero-buttons button {
     font-family: var(--font-heading);
     font-weight: 800;
     background-color: var(--color-primary);
